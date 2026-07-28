@@ -48,7 +48,7 @@ const campingDobra: CampsiteConfig = {
     {
       title: "Das Haus am See",
       text: "Das „Haus am See“ serviert Speisen und Getränke — gern auch Geburtstage und Feiern auf Voranmeldung.",
-      image: { src: `${IMG}/haus-am-see-kueche.webp`, alt: "Gericht aus der Küche vom Haus am See am Dobra-Stausee" },
+      image: { src: `${IMG}/stellplaetze-haus-am-see.webp`, alt: "Haus am See mit Schild Gastronomie Campingverwaltung Bootsverleih am Dobra-Stausee im Abendlicht" },
     },
   ],
 
